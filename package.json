@@ -1,0 +1,29 @@
+{
+  "name": "product-catalog-matcher",
+  "version": "1.0.0",
+  "description": "A smart search engine that finds products based on natural language queries with fuzzy matching and advanced filtering",
+  "main": "lib/product-search-engine.js",
+  "scripts": {
+    "test": "node test/run-test.js",
+    "demo": "node test/run-test.js"
+  },
+  "keywords": [
+    "search",
+    "fuzzy-matching",
+    "product-catalog",
+    "e-commerce",
+    "similarity-algorithm",
+    "natural-language",
+    "filtering",
+    "recommendations"
+  ],
+  "author": "Emily Webster",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/emilywebster25-jpg/product-catalog-matcher.git"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

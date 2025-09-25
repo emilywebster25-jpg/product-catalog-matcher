@@ -1,0 +1,156 @@
+[
+  {
+    "id": "WH-001",
+    "name": "Sony WH-1000XM4 Wireless Noise Cancelling Headphones",
+    "category": "Electronics",
+    "brand": "Sony",
+    "price": 349.99,
+    "description": "Industry-leading noise cancellation with 30-hour battery life",
+    "keywords": ["wireless", "bluetooth", "headphones", "noise cancelling", "premium", "over-ear"],
+    "features": ["Active Noise Cancellation", "30hr Battery", "Quick Charge", "Touch Controls"],
+    "color": ["Black", "Silver", "Blue"]
+  },
+  {
+    "id": "WH-002",
+    "name": "Apple AirPods Pro (2nd Generation)",
+    "category": "Electronics",
+    "brand": "Apple",
+    "price": 249.99,
+    "description": "Advanced Active Noise Cancellation with spatial audio",
+    "keywords": ["wireless", "earbuds", "noise cancelling", "apple", "premium", "in-ear"],
+    "features": ["Active Noise Cancellation", "Spatial Audio", "Wireless Charging", "Water Resistant"],
+    "color": ["White"]
+  },
+  {
+    "id": "KB-001",
+    "name": "Logitech MX Keys Advanced Wireless Keyboard",
+    "category": "Electronics",
+    "brand": "Logitech",
+    "price": 99.99,
+    "description": "Illuminated wireless keyboard with smart backlighting",
+    "keywords": ["wireless", "keyboard", "backlit", "productivity", "office", "bluetooth"],
+    "features": ["Smart Backlighting", "Multi-device", "USB-C Charging", "Low Profile Keys"],
+    "color": ["Graphite", "Pale Gray"]
+  },
+  {
+    "id": "MS-001",
+    "name": "Logitech MX Master 3S Wireless Mouse",
+    "category": "Electronics",
+    "brand": "Logitech",
+    "price": 99.99,
+    "description": "Advanced wireless mouse with precision scrolling",
+    "keywords": ["wireless", "mouse", "precision", "productivity", "office", "ergonomic"],
+    "features": ["Precision Scroll Wheel", "Multi-device", "USB-C Charging", "Ergonomic Design"],
+    "color": ["Graphite", "Pale Gray", "Rose"]
+  },
+  {
+    "id": "LT-001",
+    "name": "MacBook Pro 14-inch M3",
+    "category": "Electronics",
+    "brand": "Apple",
+    "price": 1999.99,
+    "description": "Powerful laptop with M3 chip and Liquid Retina XDR display",
+    "keywords": ["laptop", "macbook", "m3", "professional", "development", "premium"],
+    "features": ["M3 Chip", "14-inch Display", "18hr Battery", "Thunderbolt 4"],
+    "color": ["Space Gray", "Silver"]
+  },
+  {
+    "id": "TB-001",
+    "name": "iPad Air 10.9-inch",
+    "category": "Electronics",
+    "brand": "Apple",
+    "price": 599.99,
+    "description": "Powerful tablet with M1 chip and stunning display",
+    "keywords": ["tablet", "ipad", "m1", "portable", "creative", "touchscreen"],
+    "features": ["M1 Chip", "10.9-inch Display", "Apple Pencil Support", "Touch ID"],
+    "color": ["Space Gray", "Starlight", "Pink", "Purple", "Blue"]
+  },
+  {
+    "id": "CH-001",
+    "name": "Herman Miller Aeron Chair",
+    "category": "Furniture",
+    "brand": "Herman Miller",
+    "price": 1395.00,
+    "description": "Ergonomic office chair with advanced postural support",
+    "keywords": ["office chair", "ergonomic", "premium", "adjustable", "lumbar support"],
+    "features": ["PostureFit SL", "8Z Pellicle", "Tilt Limiter", "Adjustable Arms"],
+    "color": ["Graphite", "Mineral", "Carbon"]
+  },
+  {
+    "id": "DK-001",
+    "name": "IKEA BEKANT Standing Desk",
+    "category": "Furniture",
+    "brand": "IKEA",
+    "price": 249.00,
+    "description": "Adjustable height desk perfect for home office",
+    "keywords": ["standing desk", "adjustable", "office", "affordable", "height adjustable"],
+    "features": ["Electric Height Adjustment", "Memory Settings", "Cable Management", "Sturdy Frame"],
+    "color": ["White", "Black-brown", "Oak"]
+  },
+  {
+    "id": "BK-001",
+    "name": "The Pragmatic Programmer",
+    "category": "Books",
+    "brand": "Addison-Wesley",
+    "price": 49.99,
+    "description": "Classic programming book for professional developers",
+    "keywords": ["programming", "development", "professional", "coding", "software", "reference"],
+    "features": ["Updated Edition", "Practical Examples", "Career Advice", "Best Practices"],
+    "color": ["Paperback", "Hardcover", "eBook"]
+  },
+  {
+    "id": "BK-002",
+    "name": "Clean Code: A Handbook of Agile Software Craftsmanship",
+    "category": "Books",
+    "brand": "Prentice Hall",
+    "price": 44.99,
+    "description": "Essential guide to writing maintainable, readable code",
+    "keywords": ["clean code", "programming", "software", "craftsmanship", "best practices"],
+    "features": ["Code Examples", "Refactoring Tips", "Professional Advice", "Industry Standards"],
+    "color": ["Paperback", "Hardcover", "eBook"]
+  },
+  {
+    "id": "CL-001",
+    "name": "Patagonia Better Sweater Fleece Jacket",
+    "category": "Clothing",
+    "brand": "Patagonia",
+    "price": 119.00,
+    "description": "Cozy fleece jacket made from recycled polyester",
+    "keywords": ["fleece", "jacket", "outdoor", "sustainable", "warm", "casual"],
+    "features": ["Recycled Polyester", "Zippered Pockets", "Stand-up Collar", "Fair Trade Certified"],
+    "color": ["Navy", "Black", "Oatmeal Heather", "Industrial Green"]
+  },
+  {
+    "id": "CL-002",
+    "name": "Levi's 511 Slim Jeans",
+    "category": "Clothing",
+    "brand": "Levi's",
+    "price": 59.50,
+    "description": "Classic slim-fit jeans with authentic Levi's styling",
+    "keywords": ["jeans", "denim", "slim", "casual", "classic", "everyday"],
+    "features": ["Slim Fit", "Stretch Denim", "5-Pocket Style", "Button Fly"],
+    "color": ["Dark Wash", "Light Wash", "Black", "Indigo"]
+  },
+  {
+    "id": "SH-001",
+    "name": "Allbirds Tree Runners",
+    "category": "Shoes",
+    "brand": "Allbirds",
+    "price": 98.00,
+    "description": "Comfortable running shoes made from sustainable materials",
+    "keywords": ["running shoes", "sustainable", "comfortable", "casual", "eco-friendly"],
+    "features": ["Tree Fiber Upper", "SweetFoam Midsole", "Merino Wool Lining", "Machine Washable"],
+    "color": ["Natural White", "Thunder", "Blizzard", "Tree"]
+  },
+  {
+    "id": "SH-002",
+    "name": "Nike Air Force 1 '07",
+    "category": "Shoes",
+    "brand": "Nike",
+    "price": 110.00,
+    "description": "Classic basketball shoe with iconic Air Force 1 design",
+    "keywords": ["sneakers", "basketball", "classic", "nike air", "casual", "streetwear"],
+    "features": ["Air Sole Unit", "Leather Upper", "Rubber Outsole", "Perforated Toe"],
+    "color": ["White", "Black", "Triple White", "University Red"]
+  }
+]

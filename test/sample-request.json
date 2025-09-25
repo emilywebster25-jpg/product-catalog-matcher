@@ -1,0 +1,15 @@
+{
+  "request_id": "search-001",
+  "search_queries": [
+    "wireless headphones",
+    "programming book",
+    "ergonomic office chair",
+    "running shoes",
+    "bluetooth keyboard"
+  ],
+  "constraints": {
+    "maxPrice": 200,
+    "features": ["wireless"],
+    "preferredBrand": "Apple"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "brief_id": "tiktok-001",
+  "hook": "5 Explosive Moves to Build Power",
+  "trainer_gender": "Female",
+  "equipment": ["Bodyweight only", "Dumbbells"],
+  "level": "Intermediate",
+  "requested_exercises": [
+    "jump squat",
+    "explosive push up",
+    "lunge with knee drive",
+    "burpee",
+    "mountain climbers"
+  ]
+}
